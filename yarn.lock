@@ -16,14 +16,14 @@ __metadata:
   linkType: hard
 
 "@angular/common@npm:^22.0.0":
-  version: 22.3.2
-  resolution: "@angular/common@npm:22.3.2"
+  version: 22.3.3
+  resolution: "@angular/common@npm:22.3.3"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/core": 22.3.2
+    "@angular/core": 22.3.3
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 10/3b4b3228dc57603194d84302f5684268023b2adf3f585e5fdfce0662c51f9e9100c7704f9878a4ee5df47f14a39adfae4a3b50bbc43f45a2484a771927227ed0
+  checksum: 10/d3c83f624283bfefd4c58cca5ca8142f1e4b292dc8d19f11a260b672ee5cdbc79e32574cd4a3caa9c0ba914fcda5129c5d0c866be7c7e4b0062b7e49f18271e5
   languageName: node
   linkType: hard
 
@@ -62,12 +62,12 @@ __metadata:
   linkType: hard
 
 "@angular/core@npm:^22.0.0":
-  version: 22.3.2
-  resolution: "@angular/core@npm:22.3.2"
+  version: 22.3.3
+  resolution: "@angular/core@npm:22.3.3"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/compiler": 22.3.2
+    "@angular/compiler": 22.3.3
     rxjs: ^6.5.3 || ^7.4.0
     zone.js: ~0.15.0 || ~0.16.0
   peerDependenciesMeta:
@@ -75,7 +75,7 @@ __metadata:
       optional: true
     zone.js:
       optional: true
-  checksum: 10/dfe28a217542deaa81ef4ae4b953a8f58649713b0165586db0fc5b3ceaec7c422f093075c076e84e31394229b87cf0cb584c286f82c301ab1692c60ebd34c12c
+  checksum: 10/a62d1aef8d04494c06c6a3eea1c9948fac7f7daaf8172a8d244dc6894d284d5a7eed75090d98bdcf65eeb953d7ebd140e444b973b63c1073b1de6e63f3893d0d
   languageName: node
   linkType: hard
 
